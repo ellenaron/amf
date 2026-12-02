@@ -1,0 +1,1 @@
+A namespaceket a visual studio projektmappa szinten kezeli.
