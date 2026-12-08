@@ -6,53 +6,89 @@ using System.Threading.Tasks;
 
 namespace webapi.Models
 {
-    public class Dimensions
-    {
-        public double width { get; set; }
-        public double height { get; set; }
-        public double depth { get; set; }
-    }
+    using System;
+    using System.Collections.Generic;
 
-    public class Meta
+    namespace webapi.Models
     {
-        public DateTime createdAt { get; set; }
-        public DateTime updatedAt { get; set; }
-        public string barcode { get; set; }
-        public string qrCode { get; set; }
-    }
+        public class ProductResponse
+        {
+            public List<Product> Products { get; set; }
+            public int Total { get; set; }
+            public int Skip { get; set; }
+            public int Limit { get; set; }
 
-    public class Review
-    {
-        public int rating { get; set; }
-        public string comment { get; set; }
-        public DateTime date { get; set; }
-        public string reviewerName { get; set; }
-        public string reviewerEmail { get; set; }
-    }
+            public ProductResponse()
+            {
+                
+            }
+        }
 
-    public class Root
-    {
-        public int id { get; set; }
-        public string title { get; set; }
-        public string description { get; set; }
-        public string category { get; set; }
-        public double price { get; set; }
-        public double discountPercentage { get; set; }
-        public double rating { get; set; }
-        public int stock { get; set; }
-        public List<string> tags { get; set; }
-        public string brand { get; set; }
-        public string sku { get; set; }
-        public int weight { get; set; }
-        public Dimensions dimensions { get; set; }
-        public string warrantyInformation { get; set; }
-        public string shippingInformation { get; set; }
-        public string availabilityStatus { get; set; }
-        public List<Review> reviews { get; set; }
-        public string returnPolicy { get; set; }
-        public int minimumOrderQuantity { get; set; }
-        public Meta meta { get; set; }
-        public List<string> images { get; set; }
-        public string thumbnail { get; set; }
+        public class Product
+        {
+            public int Id { get; set; }
+            public string Title { get; set; }
+            public string Description { get; set; }
+            public string Category { get; set; }
+            public decimal Price { get; set; }
+            public double DiscountPercentage { get; set; }
+            public double Rating { get; set; }
+            public int Stock { get; set; }
+
+            public List<string> Tags { get; set; }
+
+            public string Brand { get; set; }
+            public string Sku { get; set; }
+
+            public int Weight { get; set; }
+
+            public Dimensions Dimensions { get; set; }
+
+            public string WarrantyInformation { get; set; }
+            public string ShippingInformation { get; set; }
+            public string AvailabilityStatus { get; set; }
+
+            public List<Review> Reviews { get; set; }
+
+            public string ReturnPolicy { get; set; }
+
+            public int MinimumOrderQuantity { get; set; }
+
+            public Meta Meta { get; set; }
+
+            public List<string> Images { get; set; }
+
+            public string Thumbnail { get; set; }
+
+            public Product()
+            {
+                
+            }
+        }
+
+        public class Dimensions
+        {
+            public double Width { get; set; }
+            public double Height { get; set; }
+            public double Depth { get; set; }
+        }
+
+        public class Review
+        {
+            public int Rating { get; set; }
+            public string Comment { get; set; }
+            public DateTime Date { get; set; }
+            public string ReviewerName { get; set; }
+            public string ReviewerEmail { get; set; }
+        }
+
+        public class Meta
+        {
+            public DateTime CreatedAt { get; set; }
+            public DateTime UpdatedAt { get; set; }
+            public string Barcode { get; set; }
+            public string QrCode { get; set; }
+        }
+
     }
 }

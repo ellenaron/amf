@@ -1,0 +1,15 @@
+C:\Users\ellaro093\git\amf\webapi\bin\Debug\webapi.exe.config
+C:\Users\ellaro093\git\amf\webapi\bin\Debug\webapi.exe
+C:\Users\ellaro093\git\amf\webapi\bin\Debug\webapi.pdb
+C:\Users\ellaro093\git\amf\webapi\obj\Debug\webapi.csproj.AssemblyReference.cache
+C:\Users\ellaro093\git\amf\webapi\obj\Debug\MainWindow.g.cs
+C:\Users\ellaro093\git\amf\webapi\obj\Debug\App.g.cs
+C:\Users\ellaro093\git\amf\webapi\obj\Debug\webapi_MarkupCompile.cache
+C:\Users\ellaro093\git\amf\webapi\obj\Debug\webapi_MarkupCompile.lref
+C:\Users\ellaro093\git\amf\webapi\obj\Debug\MainWindow.baml
+C:\Users\ellaro093\git\amf\webapi\obj\Debug\webapi.g.resources
+C:\Users\ellaro093\git\amf\webapi\obj\Debug\webapi.Properties.Resources.resources
+C:\Users\ellaro093\git\amf\webapi\obj\Debug\webapi.csproj.GenerateResource.cache
+C:\Users\ellaro093\git\amf\webapi\obj\Debug\webapi.csproj.CoreCompileInputs.cache
+C:\Users\ellaro093\git\amf\webapi\obj\Debug\webapi.exe
+C:\Users\ellaro093\git\amf\webapi\obj\Debug\webapi.pdb

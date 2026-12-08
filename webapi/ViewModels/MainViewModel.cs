@@ -5,14 +5,17 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Input;
+using webapi.Services;
 
 namespace webapi.ViewModels
 {
-    internal class MainViewModel :ViewModelBase
+    internal class MainViewModel : ViewModelBase
     {
         ICommand _loadApi;
-        public MainViewModel() 
+        IProductAPIService _productAPIService;
+        public MainViewModel(IProductAPIService productAPIService) 
         {
+            _productAPIService = productAPIService;
             _loadApi = new Commands.RelayCommand((object obj) => { LoadJSON(); }); 
         }
 
@@ -24,7 +27,7 @@ namespace webapi.ViewModels
 
         private void LoadJSON()
         {
-
+            var results = _productAPIService.GetProducts();
         }
     }
 }

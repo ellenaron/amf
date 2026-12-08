@@ -3,11 +3,12 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using webapi.Models.webapi.Models;
 
 namespace webapi.Services
 {
-    internal interface IProductAPIService
+    public interface IProductAPIService
     {
-        Products GetProducts();
+        ProductResponse GetProducts();
     }
 }

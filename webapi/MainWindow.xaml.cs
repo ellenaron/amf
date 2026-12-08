@@ -13,6 +13,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using webapi.Services;
 
 namespace webapi
 {
@@ -26,12 +27,11 @@ namespace webapi
         public MainWindow()
         {
             InitializeComponent();
-            DataContext = new ViewModels.MainViewModel();
-
             _httpClient = new HttpClient{ BaseAddress = new Uri("https://dummyjson.com/") };
 
             // ProductService class instance
-
+            var apiservice = new ProductAPIService(_httpClient);
+            DataContext = new ViewModels.MainViewModel(apiservice);
         }
     }
 }
