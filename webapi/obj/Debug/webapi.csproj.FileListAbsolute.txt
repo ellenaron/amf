@@ -13,3 +13,6 @@ C:\Users\ellaro093\git\amf\webapi\obj\Debug\webapi.csproj.GenerateResource.cache
 C:\Users\ellaro093\git\amf\webapi\obj\Debug\webapi.csproj.CoreCompileInputs.cache
 C:\Users\ellaro093\git\amf\webapi\obj\Debug\webapi.exe
 C:\Users\ellaro093\git\amf\webapi\obj\Debug\webapi.pdb
+C:\Users\ellaro093\git\amf\webapi\bin\Debug\Newtonsoft.Json.dll
+C:\Users\ellaro093\git\amf\webapi\bin\Debug\Newtonsoft.Json.xml
+C:\Users\ellaro093\git\amf\webapi\obj\Debug\webapi.csproj.Up2Date

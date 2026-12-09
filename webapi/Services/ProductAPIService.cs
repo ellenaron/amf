@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Newtonsoft.Json;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Net.Http;
@@ -22,11 +23,7 @@ namespace webapi.Services
             string relativeUrl = "products";
             string json = httpClient.GetStringAsync(relativeUrl).GetAwaiter().GetResult();
 
-            ProductResponse productResponse = 
-
-            List<Product> products = new List<Product>();
-            ProductResponse productResponse = new ProductResponse();
-            productResponse.Products = products;
+            ProductResponse productResponse = JsonConvert.DeserializeObject<ProductResponse>(json);
             return productResponse;
         }
     }

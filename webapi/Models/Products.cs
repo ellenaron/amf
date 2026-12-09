@@ -8,6 +8,7 @@ namespace webapi.Models
 {
     using System;
     using System.Collections.Generic;
+    using System.Collections.ObjectModel;
 
     namespace webapi.Models
     {
@@ -17,11 +18,6 @@ namespace webapi.Models
             public int Total { get; set; }
             public int Skip { get; set; }
             public int Limit { get; set; }
-
-            public ProductResponse()
-            {
-                
-            }
         }
 
         public class Product
@@ -59,11 +55,6 @@ namespace webapi.Models
             public List<string> Images { get; set; }
 
             public string Thumbnail { get; set; }
-
-            public Product()
-            {
-                
-            }
         }
 
         public class Dimensions

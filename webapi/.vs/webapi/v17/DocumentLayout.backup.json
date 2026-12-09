@@ -7,20 +7,16 @@
       "RelativeMoniker": "D:0:0:{EDA0494E-904F-494D-BDFF-6479AA0A22B1}|webapi.csproj|solutionrelative:viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EDA0494E-904F-494D-BDFF-6479AA0A22B1}|webapi.csproj|c:\\users\\ellaro093\\git\\amf\\webapi\\services\\productapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EDA0494E-904F-494D-BDFF-6479AA0A22B1}|webapi.csproj|solutionrelative:services\\productapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EDA0494E-904F-494D-BDFF-6479AA0A22B1}|webapi.csproj|C:\\Users\\ellaro093\\git\\amf\\webapi\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDA0494E-904F-494D-BDFF-6479AA0A22B1}|webapi.csproj|solutionrelative:commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EDA0494E-904F-494D-BDFF-6479AA0A22B1}|webapi.csproj|c:\\users\\ellaro093\\git\\amf\\webapi\\webshopapi.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
-      "RelativeMoniker": "D:0:0:{EDA0494E-904F-494D-BDFF-6479AA0A22B1}|webapi.csproj|solutionrelative:webshopapi.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EDA0494E-904F-494D-BDFF-6479AA0A22B1}|webapi.csproj|c:\\users\\ellaro093\\git\\amf\\webapi\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EDA0494E-904F-494D-BDFF-6479AA0A22B1}|webapi.csproj|solutionrelative:models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EDA0494E-904F-494D-BDFF-6479AA0A22B1}|webapi.csproj|C:\\Users\\ellaro093\\git\\amf\\webapi\\services\\iproductapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EDA0494E-904F-494D-BDFF-6479AA0A22B1}|webapi.csproj|c:\\users\\ellaro093\\git\\amf\\webapi\\services\\iproductapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EDA0494E-904F-494D-BDFF-6479AA0A22B1}|webapi.csproj|solutionrelative:services\\iproductapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDA0494E-904F-494D-BDFF-6479AA0A22B1}|webapi.csproj|C:\\Users\\ellaro093\\git\\amf\\webapi\\services\\productapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDA0494E-904F-494D-BDFF-6479AA0A22B1}|webapi.csproj|solutionrelative:services\\productapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EDA0494E-904F-494D-BDFF-6479AA0A22B1}|webapi.csproj|C:\\Users\\ellaro093\\git\\amf\\webapi\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -29,6 +25,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{EDA0494E-904F-494D-BDFF-6479AA0A22B1}|webapi.csproj|C:\\Users\\ellaro093\\git\\amf\\webapi\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EDA0494E-904F-494D-BDFF-6479AA0A22B1}|webapi.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDA0494E-904F-494D-BDFF-6479AA0A22B1}|webapi.csproj|C:\\Users\\ellaro093\\git\\amf\\webapi\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDA0494E-904F-494D-BDFF-6479AA0A22B1}|webapi.csproj|solutionrelative:models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,76 +38,63 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IProductAPIService.cs",
+              "DocumentMoniker": "C:\\Users\\ellaro093\\git\\amf\\webapi\\Services\\IProductAPIService.cs",
+              "RelativeDocumentMoniker": "Services\\IProductAPIService.cs",
+              "ToolTip": "C:\\Users\\ellaro093\\git\\amf\\webapi\\Services\\IProductAPIService.cs",
+              "RelativeToolTip": "Services\\IProductAPIService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T10:40:53.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\ellaro093\\git\\amf\\webapi\\Commands\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "Commands\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\ellaro093\\git\\amf\\webapi\\Commands\\RelayCommand.cs",
+              "RelativeToolTip": "Commands\\RelayCommand.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAqwBIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T10:15:51.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Products.cs",
+              "DocumentMoniker": "C:\\Users\\ellaro093\\git\\amf\\webapi\\Models\\Products.cs",
+              "RelativeDocumentMoniker": "Models\\Products.cs",
+              "ToolTip": "C:\\Users\\ellaro093\\git\\amf\\webapi\\Models\\Products.cs",
+              "RelativeToolTip": "Models\\Products.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T10:22:12.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "ProductAPIService.cs",
               "DocumentMoniker": "C:\\Users\\ellaro093\\git\\amf\\webapi\\Services\\ProductAPIService.cs",
               "RelativeDocumentMoniker": "Services\\ProductAPIService.cs",
               "ToolTip": "C:\\Users\\ellaro093\\git\\amf\\webapi\\Services\\ProductAPIService.cs",
               "RelativeToolTip": "Services\\ProductAPIService.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAIBCwBIAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAA0AAAAAAAAAAIA1wBYAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T08:15:23.744Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "WEBShopAPI.md",
-              "DocumentMoniker": "C:\\Users\\ellaro093\\git\\amf\\webapi\\WEBShopAPI.md",
-              "RelativeDocumentMoniker": "WEBShopAPI.md",
-              "ToolTip": "C:\\Users\\ellaro093\\git\\amf\\webapi\\WEBShopAPI.md",
-              "RelativeToolTip": "WEBShopAPI.md",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
-              "WhenOpened": "2026-12-08T07:35:35.473Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Products.cs",
-              "DocumentMoniker": "C:\\Users\\ellaro093\\git\\amf\\webapi\\Models\\Products.cs",
-              "RelativeDocumentMoniker": "Models\\Products.cs",
-              "ToolTip": "C:\\Users\\ellaro093\\git\\amf\\webapi\\Models\\Products.cs",
-              "RelativeToolTip": "Models\\Products.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAA+wBYAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T12:20:50.931Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "IProductAPIService.cs",
-              "DocumentMoniker": "C:\\Users\\ellaro093\\git\\amf\\webapi\\Services\\IProductAPIService.cs",
-              "RelativeDocumentMoniker": "Services\\IProductAPIService.cs",
-              "ToolTip": "C:\\Users\\ellaro093\\git\\amf\\webapi\\Services\\IProductAPIService.cs",
-              "RelativeToolTip": "Services\\IProductAPIService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T12:19:37.71Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "MainViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\ellaro093\\git\\amf\\webapi\\ViewModels\\MainViewModel.cs",
-              "RelativeDocumentMoniker": "ViewModels\\MainViewModel.cs",
-              "ToolTip": "C:\\Users\\ellaro093\\git\\amf\\webapi\\ViewModels\\MainViewModel.cs",
-              "RelativeToolTip": "ViewModels\\MainViewModel.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAmwB0AAAA7AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T11:07:41.732Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\ellaro093\\git\\amf\\webapi\\MainWindow.xaml",
               "RelativeDocumentMoniker": "MainWindow.xaml",
@@ -119,13 +106,26 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 0,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ellaro093\\git\\amf\\webapi\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\ellaro093\\git\\amf\\webapi\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAqwEcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T11:07:41.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\ellaro093\\git\\amf\\webapi\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "MainWindow.xaml.cs",
               "ToolTip": "C:\\Users\\ellaro093\\git\\amf\\webapi\\MainWindow.xaml.cs",
               "RelativeToolTip": "MainWindow.xaml.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAAACEAAABDAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA3wA8AAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-02T10:55:26.962Z",
               "EditorCaption": ""

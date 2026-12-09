@@ -6,20 +6,69 @@
         xmlns:local="clr-namespace:webapi"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
+    <Window.Resources>
+        <Style TargetType="Button">
+            <Setter Property="Background" 
+                    Value="LightGray" />
+            <Setter Property="FontWeight" 
+                    Value="Bold" />
+            <Setter Property="Padding" 
+                    Value="10 5" />
+            <Setter Property="BorderBrush" 
+                    Value="DarkGray" />
+        </Style>
+        <Style TargetType="DataGridColumnHeader">
+            <Setter Property="Background" 
+                    Value="LightGray" />
+            <Setter Property="FontWeight" 
+                    Value="Bold" />
+            <Setter Property="HorizontalContentAlignment" 
+                    Value="Center" />
+            <Setter Property="Foreground"
+                    Value="White" />
+        </Style>
+    </Window.Resources>
     <Grid>
         <Grid.RowDefinitions>
             <RowDefinition Height="40" />
             <RowDefinition Height="240" />
             <RowDefinition Height="*" />
         </Grid.RowDefinitions>
-        <Button VerticalAlignment="Center"
-                HorizontalAlignment="Left"
-                Content="Load products"
-                Padding="10 5"
-                Margin="10 0"
-                Command="{Binding LoadApi}"/>
+        <StackPanel Orientation="Horizontal">
+            <Button Content="Load products"
+                    VerticalAlignment="Center"
+                    HorizontalAlignment="Left"
+                    Margin="10 0 10 0"
+                    Command="{Binding LoadApi}"/>
+            <ComboBox ItemsSource="{Binding Categories}"
+                      SelectedItem="{Binding SelectedCategory}"
+                      VerticalAlignment="Center"
+                      Padding="10 5"
+                      Width="200"/>
+            <TextBox Margin="10 0"
+                     VerticalAlignment="Center"
+                     Padding="10 5"
+                     Width="200"
+                     Text="{Binding AvgPrice}"/>
+        </StackPanel>
         <DataGrid Grid.Row="1"
                   Margin="10"
-                  AutoGenerateColumns="True" />
+                  AutoGenerateColumns="False"
+                  ItemsSource="{Binding ProductsView}">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Id" 
+                                    Binding="{Binding Id}" 
+                                    Width="Auto" />
+                <DataGridTextColumn Header="Title" 
+                                    Binding="{Binding Title}" 
+                                    Width="*" />
+                <DataGridTextColumn Header="Price" 
+                                    Binding="{Binding Price}" 
+                                    Width="Auto" />
+                <DataGridTextColumn Header="Category" 
+                                    Binding="{Binding Category}" 
+                                    Width="Auto" />
+            </DataGrid.Columns>
+        </DataGrid>
     </Grid>
 </Window>
