@@ -1,0 +1,15 @@
+C:\Users\ellaro093\git\amf\KomfortZona\atirt\obj\Debug\atirt.csproj.AssemblyReference.cache
+C:\Users\ellaro093\git\amf\KomfortZona\atirt\obj\Debug\App.g.cs
+C:\Users\ellaro093\git\amf\KomfortZona\atirt\obj\Debug\atirt_MarkupCompile.cache
+C:\Users\ellaro093\git\amf\KomfortZona\atirt\bin\Debug\atirt.exe.config
+C:\Users\ellaro093\git\amf\KomfortZona\atirt\bin\Debug\atirt.exe
+C:\Users\ellaro093\git\amf\KomfortZona\atirt\bin\Debug\atirt.pdb
+C:\Users\ellaro093\git\amf\KomfortZona\atirt\obj\Debug\MainWindow.g.cs
+C:\Users\ellaro093\git\amf\KomfortZona\atirt\obj\Debug\atirt_MarkupCompile.lref
+C:\Users\ellaro093\git\amf\KomfortZona\atirt\obj\Debug\MainWindow.baml
+C:\Users\ellaro093\git\amf\KomfortZona\atirt\obj\Debug\atirt.g.resources
+C:\Users\ellaro093\git\amf\KomfortZona\atirt\obj\Debug\atirt.Properties.Resources.resources
+C:\Users\ellaro093\git\amf\KomfortZona\atirt\obj\Debug\atirt.csproj.GenerateResource.cache
+C:\Users\ellaro093\git\amf\KomfortZona\atirt\obj\Debug\atirt.csproj.CoreCompileInputs.cache
+C:\Users\ellaro093\git\amf\KomfortZona\atirt\obj\Debug\atirt.exe
+C:\Users\ellaro093\git\amf\KomfortZona\atirt\obj\Debug\atirt.pdb

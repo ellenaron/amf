@@ -1,0 +1,93 @@
+<Window x:Class="KomfortZona.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="A komfortzóna határán" Width="860" Height="690"
+        MinWidth="740" MinHeight="650" WindowStartupLocation="CenterScreen"
+        Background="#101827">
+    <Window.Resources>
+        <Style TargetType="Button">
+            <Setter Property="Background" Value="#2563EB" />
+            <Setter Property="Foreground" Value="White" />
+            <Setter Property="Padding" Value="16,10" />
+            <Setter Property="Margin" Value="5" />
+            <Setter Property="FontSize" Value="15" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="Cursor" Value="Hand" />
+        </Style>
+    </Window.Resources>
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="A KOMFORTZÓNA HATÁRÁN"
+                   Foreground="White" FontSize="27" FontWeight="Bold"
+                   HorizontalAlignment="Center" Margin="0,4,0,10" />
+        <TextBlock Grid.Row="1" x:Name="FeladatSzoveg"
+                   Text="A figura biztonságban van. Vajon elindul?"
+                   Foreground="#CBD5E1" FontSize="17" TextAlignment="Center"
+                   TextWrapping="Wrap" Margin="0,0,0,10" />
+
+        <Viewbox Grid.Row="2" Stretch="Uniform">
+            <Canvas Width="700" Height="370">
+                <!-- A nagy kör a pánikzóna határát jelzi. -->
+                <Ellipse Width="590" Height="340" Canvas.Left="55" Canvas.Top="15"
+                         Fill="#482B3A" Stroke="#F87171" StrokeThickness="3" />
+                <Ellipse Width="440" Height="285" Canvas.Left="130" Canvas.Top="43"
+                         Fill="#51432C" Stroke="#FBBF24" StrokeThickness="3" />
+                <!-- A komfortzóna a középpont körül növekszik. -->
+                <Ellipse x:Name="KomfortKor" Width="150" Height="150"
+                         Canvas.Left="275" Canvas.Top="110"
+                         Fill="#145548" Stroke="#34D399" StrokeThickness="4" />
+                <TextBlock Text="PÁNIKZÓNA" Foreground="#FCA5A5" FontSize="16"
+                           FontWeight="Bold" Canvas.Left="298" Canvas.Top="25" />
+                <TextBlock Text="TANULÁSI ZÓNA" Foreground="#FDE68A" FontSize="16"
+                           FontWeight="Bold" Canvas.Left="275" Canvas.Top="67" />
+                <TextBlock Text="KOMFORT" Foreground="#A7F3D0" FontSize="14"
+                           FontWeight="Bold" Canvas.Left="318" Canvas.Top="133" />
+                <Border x:Name="Figura" Width="44" Height="44" CornerRadius="22"
+                        Background="#DBEAFE" BorderBrush="#1D4ED8" BorderThickness="3"
+                        Canvas.Left="328" Canvas.Top="174">
+                    <TextBlock Text="☺" FontSize="27" Foreground="#1E40AF"
+                               HorizontalAlignment="Center" VerticalAlignment="Center" />
+                </Border>
+            </Canvas>
+        </Viewbox>
+
+        <TextBlock Grid.Row="3" x:Name="Uzenet" Text="A tanulás egy döntéssel kezdődik."
+                   Foreground="White" FontWeight="SemiBold" FontSize="18"
+                   TextAlignment="Center" TextWrapping="Wrap" Margin="0,10,0,8" />
+        <StackPanel Grid.Row="4" Orientation="Vertical" HorizontalAlignment="Center">
+            <WrapPanel HorizontalAlignment="Center">
+                <Button x:Name="KihivasGomb" Content="Vállalok egy kihívást" Click="KihivasGomb_Click" />
+                <Button x:Name="MaradokGomb" Content="Inkább maradok" Background="#475569"
+                        Click="MaradokGomb_Click" />
+                <Button Content="Újrakezdés" Background="#475569" Click="UjrakezdesGomb_Click" />
+            </WrapPanel>
+            <Button x:Name="MeglepetesGomb" Content="Mutasd meg, ki volt a főszereplő!"
+                    Background="#059669" Visibility="Collapsed" Click="MeglepetesGomb_Click"
+                    HorizontalAlignment="Center" />
+        </StackPanel>
+
+        <Grid x:Name="MeglepetesPanel" Grid.RowSpan="5" Visibility="Collapsed"
+              Background="#101827">
+            <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" MaxWidth="700">
+                <TextBlock Text="A FŐSZEREPLŐ TE VOLTÁL!" FontSize="36"
+                           FontWeight="Bold" Foreground="#6EE7B7"
+                           TextAlignment="Center" TextWrapping="Wrap" />
+                <TextBlock Text="Az óra elején még nem tudtad elkészíteni ezt a programot. Most már igen."
+                           FontSize="23" Foreground="White" TextWrapping="Wrap"
+                           TextAlignment="Center" Margin="0,30,0,15" />
+                <TextBlock Text="Nemcsak egy alkalmazást készítettél. Fejlődtél."
+                           FontSize="20" Foreground="#FDE68A" TextWrapping="Wrap"
+                           TextAlignment="Center" Margin="0,0,0,35" />
+                <Button Content="Újrakezdés" Click="UjrakezdesGomb_Click"
+                        HorizontalAlignment="Center" />
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Window>
