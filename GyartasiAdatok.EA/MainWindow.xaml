@@ -1,0 +1,71 @@
+﻿<Window x:Class="GyartasiAdatok.EA.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:GyartasiAdatok.EA"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Margin="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" 
+                    Orientation="Horizontal" 
+                    Margin="0,0,0,10">
+            <TextBlock Text="Rajzszám:" 
+                       VerticalAlignment="Center" 
+                       Margin="0,0,8,0" />
+            <ComboBox Width="160"
+                      ItemsSource="{Binding Rajzszamok}"
+                      SelectedItem="{Binding KivalasztottRajzszam}" />
+        </StackPanel>
+
+        <DataGrid Grid.Row="1"
+                  ItemsSource="{Binding Tetelek}"
+                  AutoGenerateColumns="False"
+                  IsReadOnly="True"
+                  CanUserAddRows="False"
+                  AlternatingRowBackground="#F3F3F3"
+                  GridLinesVisibility="Horizontal">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Rajzszám" 
+                                    Binding="{Binding Rajzszam}" 
+                                    Width="*" />
+                <DataGridTextColumn Header="Tételszám" 
+                                    Binding="{Binding Tetelszam}" 
+                                    Width="*" />
+                <DataGridTextColumn Header="Darabszám" 
+                                    Binding="{Binding Darabszam}" 
+                                    Width="*" />
+                <DataGridTextColumn Header="Költség (Ft)" 
+                                    Binding="{Binding Koltseg}" 
+                                    Width="*" />
+                <DataGridTextColumn Header="Gyártási idő (óra)" 
+                                    Binding="{Binding GyartasiIdo}" 
+                                    Width="*" />
+                <DataGridTextColumn Header="Megnevezés" 
+                                    Binding="{Binding Megnevezes}" 
+                                    Width="1.5*" />
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <StackPanel Grid.Row="2" 
+                    Margin="0,10,0,0">
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Összes költség:" 
+                           FontSize="16" 
+                           FontWeight="Bold" 
+                           Margin="0,0,8,0" />
+                <TextBlock Text="{Binding OsszKoltseg}" 
+                           FontSize="16" />
+            </StackPanel>
+            <TextBlock Text="{Binding HibaUzenet}" 
+                       Foreground="Red" 
+                       TextWrapping="Wrap" />
+        </StackPanel>
+    </Grid>
+</Window>

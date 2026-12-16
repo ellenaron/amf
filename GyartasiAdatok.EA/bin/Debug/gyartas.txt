@@ -1,0 +1,6 @@
+Rajzszám;Tételszám;Darabszám;Költség (FT); Gyártási idő (óra); Megnevezés
+RZ-1001;T-001;10;5000;2.5;Esztergálás
+RZ-1001;T-002;5;8000;3.0;Marás
+RZ-1002;T-003;20;2000;1.0;Fúrás
+RZ-1002;T-004;15;3000;1.5;Hegesztés
+RZ-1003;T-005;8;12000;4.0;Öntés

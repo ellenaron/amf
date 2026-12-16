@@ -7,15 +7,15 @@
       "RelativeMoniker": "D:0:0:{203EDD8E-2078-4B4F-B644-0C89A7BAB082}|atirt.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{203EDD8E-2078-4B4F-B644-0C89A7BAB082}|atirt.csproj|c:\\users\\ellaro093\\git\\amf\\komfortzona\\atirt\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{203EDD8E-2078-4B4F-B644-0C89A7BAB082}|atirt.csproj|C:\\Users\\ellaro093\\git\\amf\\KomfortZona\\atirt\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{203EDD8E-2078-4B4F-B644-0C89A7BAB082}|atirt.csproj|solutionrelative:commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{203EDD8E-2078-4B4F-B644-0C89A7BAB082}|atirt.csproj|c:\\users\\ellaro093\\git\\amf\\komfortzona\\atirt\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{203EDD8E-2078-4B4F-B644-0C89A7BAB082}|atirt.csproj|C:\\Users\\ellaro093\\git\\amf\\KomfortZona\\atirt\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{203EDD8E-2078-4B4F-B644-0C89A7BAB082}|atirt.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{203EDD8E-2078-4B4F-B644-0C89A7BAB082}|atirt.csproj|c:\\users\\ellaro093\\git\\amf\\komfortzona\\atirt\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{203EDD8E-2078-4B4F-B644-0C89A7BAB082}|atirt.csproj|C:\\Users\\ellaro093\\git\\amf\\KomfortZona\\atirt\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{203EDD8E-2078-4B4F-B644-0C89A7BAB082}|atirt.csproj|solutionrelative:viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -38,8 +38,7 @@
               "RelativeToolTip": "ViewModels\\MainViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T08:30:22.895Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-15T08:30:22.895Z"
             },
             {
               "$type": "Document",
@@ -51,8 +50,7 @@
               "RelativeToolTip": "Commands\\RelayCommand.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T08:22:52.154Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-15T08:22:52.154Z"
             },
             {
               "$type": "Document",
@@ -60,8 +58,8 @@
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\ellaro093\\git\\amf\\KomfortZona\\atirt\\MainWindow.xaml",
               "RelativeDocumentMoniker": "MainWindow.xaml",
-              "ToolTip": "C:\\Users\\ellaro093\\git\\amf\\KomfortZona\\atirt\\MainWindow.xaml",
-              "RelativeToolTip": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\ellaro093\\git\\amf\\KomfortZona\\atirt\\MainWindow.xaml*",
+              "RelativeToolTip": "MainWindow.xaml*",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-15T07:43:10.585Z",
               "EditorCaption": ""
@@ -76,8 +74,7 @@
               "RelativeToolTip": "MainWindow.xaml.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAAA0AAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T07:43:09.959Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-15T07:43:09.959Z"
             }
           ]
         }

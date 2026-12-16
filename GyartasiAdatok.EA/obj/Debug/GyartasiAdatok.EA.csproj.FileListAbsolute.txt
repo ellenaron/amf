@@ -1,0 +1,15 @@
+C:\Users\ellaro093\git\amf\GyartasiAdatok.EA\obj\Debug\GyartasiAdatok.EA.csproj.AssemblyReference.cache
+C:\Users\ellaro093\git\amf\GyartasiAdatok.EA\obj\Debug\MainWindow.g.cs
+C:\Users\ellaro093\git\amf\GyartasiAdatok.EA\obj\Debug\App.g.cs
+C:\Users\ellaro093\git\amf\GyartasiAdatok.EA\obj\Debug\GyartasiAdatok.EA_MarkupCompile.cache
+C:\Users\ellaro093\git\amf\GyartasiAdatok.EA\obj\Debug\GyartasiAdatok.EA_MarkupCompile.lref
+C:\Users\ellaro093\git\amf\GyartasiAdatok.EA\bin\Debug\GyartasiAdatok.EA.exe.config
+C:\Users\ellaro093\git\amf\GyartasiAdatok.EA\bin\Debug\GyartasiAdatok.EA.exe
+C:\Users\ellaro093\git\amf\GyartasiAdatok.EA\bin\Debug\GyartasiAdatok.EA.pdb
+C:\Users\ellaro093\git\amf\GyartasiAdatok.EA\obj\Debug\MainWindow.baml
+C:\Users\ellaro093\git\amf\GyartasiAdatok.EA\obj\Debug\GyartasiAdatok.EA.g.resources
+C:\Users\ellaro093\git\amf\GyartasiAdatok.EA\obj\Debug\GyartasiAdatok.EA.Properties.Resources.resources
+C:\Users\ellaro093\git\amf\GyartasiAdatok.EA\obj\Debug\GyartasiAdatok.EA.csproj.GenerateResource.cache
+C:\Users\ellaro093\git\amf\GyartasiAdatok.EA\obj\Debug\GyartasiAdatok.EA.csproj.CoreCompileInputs.cache
+C:\Users\ellaro093\git\amf\GyartasiAdatok.EA\obj\Debug\GyartasiAdatok.EA.exe
+C:\Users\ellaro093\git\amf\GyartasiAdatok.EA\obj\Debug\GyartasiAdatok.EA.pdb
